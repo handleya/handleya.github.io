@@ -41,6 +41,8 @@
     </section>
 
     <!-- ============ SECTION 2: PROJECTS ============ -->
+    <!-- Yellow highlighted text (class="todo") marks details only you can fill in.
+         Replace the text, then delete the <span class="todo"> or class="todo" wrapper. -->
     <section id="projects">
       <h2>Projects</h2>
 
@@ -50,32 +52,39 @@
         <article class="project">
           <div class="project-photos">
             <div class="project-image">
-              <img src="project-1.jpg" alt="Describe project 1 photo here">
-              <div class="placeholder">Project 1 image</div>
+              <img src="project-1.jpg" alt="Qucs-s schematic of an inverting bandpass op amp circuit with its AC simulation plot of gain versus frequency, 10 Hz to 100 kHz">
             </div>
             <div class="project-image 2">
-              <img src="project-1b.jpg" alt="Describe project 1 photo 2 here">
+              <img src="project-1b.jpg" alt="Inverting Bandpass Op Amp Circuit: additional figure">
             </div>
             <div class="project-image 3">
-              <img src="project-1c.jpg" alt="Describe project 1 photo 3 here">
+              <img src="project-1c.jpg" alt="Inverting Bandpass Op Amp Circuit: additional figure">
             </div>
           </div>
-            <div class="project-body">
-              <h3>Inverting Bandpass Op Amp Circuit</h3>
-              <p>
-                This is an inverting bandpass filter circuit that uses the MCP6001 op amp.
-                Provided with a starter file .sch that contained just the op amp, power
-                supplies, and sinusoidal voltage source, I finished implementing the filter
-                using two resistors and two capacitors. I rearranged the corner frequency
-                equation we discussed in class to get the capacitor values and chose the resistor
-                values so that the circuit would have a gain of 10. As showcased in the above image, 
-                the circuit creates a bandpass filter where the lower cutoff frequency is 17dB at 100Hz
-                and the upper cutoff frequency is 16.6dB (rounds to 17) at 10kHz. This demonstrates
-                that I have learned how to solve this circuit by hand and create an accurate
-                virtual simulation of the circuit. I am now able to do the same with other
-                types of circuits, not just bandpass filters.
-              </p>
-            </div>
+          <div class="project-body">
+            <h3>Inverting Bandpass Op Amp Circuit</h3>
+            <p>
+              This is an inverting bandpass filter circuit that uses the MCP6001 op amp.
+              Provided with a starter file .sch that contained just the op amp, power
+              supplies, and sinusoidal voltage source, I finished implementing the filter
+              using two resistors and two capacitors. I rearranged the corner frequency
+              equation we discussed in class to get the capacitor values and chose the resistor
+              values so that the circuit would have a gain of 10. As showcased in the above image,
+              the circuit creates a bandpass filter where the lower cutoff frequency is 17dB at 100Hz
+              and the upper cutoff frequency is 16.6dB (rounds to 17) at 10kHz. This demonstrates
+              that I have learned how to solve this circuit by hand and create an accurate
+              virtual simulation of the circuit. I am now able to do the same with other
+              types of circuits, not just bandpass filters.
+            </p>
+            <p class="caution">
+              <strong>Check the op amp's supply limits before building this circuit.</strong>
+              The simulation shown above uses &plusmn;15&nbsp;V supplies (30&nbsp;V total, from the
+              provided starter file), but the MCP6001 is specified for a 1.8&nbsp;V to 6.0&nbsp;V
+              supply with an absolute maximum of 7.0&nbsp;V (Microchip MCP6001/2/4 datasheet).
+              Before building it on hardware, the supplies would need to be reduced to stay
+              within those limits, and the input amplitude lowered so the gain of 10 does not
+              clip the output.
+            </p>
           </div>
         </article>
         <br>
@@ -83,30 +92,28 @@
         <article class="project">
           <div class="project-photos">
             <div class="project-image">
-              <img src="project-2.jpg" alt="Describe project 2 photo here">
-              <div class="placeholder">Project 2 image</div>
+              <img src="project-2.jpg" alt="Simulated first homework circuit, which has current sources, with node voltages of 60 V at N001, 20 V at N002 and 160 V at N004">
             </div>
             <div class="project-image 2">
-              <img src="project-2b.jpg" alt="Describe project 2 photo 2 here">
+              <img src="project-2b.jpg" alt="Simulated second homework circuit with node voltages of 2.5 V at N003 and 7.5 V at N005">
             </div>
             <div class="project-image 3">
-              <img src="project-2c.jpg" alt="Describe project 2 photo 3 here">
+              <img src="project-2c.jpg" alt="Homework Circuit Analysis: additional figure">
             </div>
           </div>
-            <div class="project-body">
-              <h3>Homework Circuit Analysis</h3>
-              <p>
-                These two circuits are circuits we had to solve as homework problems. I
-                solved the circuits by hand first and then built and simulated them in
-                Ngspice/Qucs-s to check my answers. These circuits demonstrate node voltage
-                concepts. For the first circuit, the one with the current sources, the 
-                voltage at node N001 is 60V, 20V at N002, and 160V at N004. The second
-                circuit has a voltage of 2.5V at N003 and 7.5V at N005. I learned how to 
-                use virtual simulations to check my circuit calculations. This artifact
-                demonstrates that I am able to put into practice the concepts we've discussed
-                in class.
-              </p>
-            </div>
+          <div class="project-body">
+            <h3>Homework Circuit Analysis</h3>
+            <p>
+              These two circuits are circuits we had to solve as homework problems. I
+              solved the circuits by hand first and then built and simulated them in
+              Ngspice/Qucs-s to check my answers. These circuits demonstrate node voltage
+              concepts. For the first circuit, the one with the current sources, the
+              voltage at node N001 is 60V, 20V at N002, and 160V at N004. The second
+              circuit has a voltage of 2.5V at N003 and 7.5V at N005. I learned how to
+              use virtual simulations to check my circuit calculations. This artifact
+              demonstrates that I am able to put into practice the concepts we've discussed
+              in class.
+            </p>
           </div>
         </article>
         <br>
@@ -114,32 +121,76 @@
         <article class="project">
           <div class="project-photos">
             <div class="project-image">
-              <img src="project-3.jpg" alt="Describe project 3 photo here">
-              <div class="placeholder">Project 3 image</div>
+              <img src="project-3.jpg" alt="MATLAB plot of LED current versus voltage with a line of best fit used to extract Is, N and Rs">
             </div>
             <div class="project-image 2">
-              <img src="project-3b.jpg" alt="Describe project 3 photo 2 here">
+              <img src="project-3b.jpg" alt="LED (diode) Measurements: additional figure">
             </div>
             <div class="project-image 3">
-              <img src="project-3c.jpg" alt="Describe project 3 photo 3 here">
+              <img src="project-3c.jpg" alt="LED (diode) Measurements: additional figure">
             </div>
           </div>
-            <div class="project-body">
-              <h3>LED (diode) Measurements</h3>
-              <p>
-                This is a plot created in MATLAB with a line of best fit to calculate
-                Is, N, and Rs for an LED (diode). The circuit had a 10 ohm resistor 
-                and LED connected to the drain of a PMOS. A power supply and a function 
-                generator were hooked up to the circuit to get the maximum voltage across 
-                the LED and resistor. Using an oscilloscope, the voltage across both
-                components was converted into a .csv so that the data for the LED could
-                be plotted for its current vs. voltage. The line of best fit returned the
-                values of 3.93e-17 A for Is, 2.11 for N, and 2 ohms for Rs. This circuit
-                analysis lab taught me how to find the Is, N, and Rs values for a diode by 
-                using an oscilloscope to collect data and plot current vs. voltage of the
-                LED. This demonstrates my ability to collect and analyze data, plot data
-                using MATLAB, and find values of physical components through calculations.
-              </p>
+          <div class="project-body">
+            <h3>LED (diode) Measurements</h3>
+            <p>
+              This is a plot created in MATLAB with a line of best fit to calculate
+              Is, N, and Rs for an LED (diode). The circuit had a 10 ohm resistor
+              and LED connected to the drain of a PMOS. A power supply and a function
+              generator were hooked up to the circuit to get the maximum voltage across
+              the LED and resistor. Using an oscilloscope, the voltage across both
+              components was converted into a .csv so that the data for the LED could
+              be plotted for its current vs. voltage. The line of best fit returned the
+              values of 3.93e-17 A for Is, 2.11 for N, and 2 ohms for Rs. This circuit
+              analysis lab taught me how to find the Is, N, and Rs values for a diode by
+              using an oscilloscope to collect data and plot current vs. voltage of the
+              LED. This demonstrates my ability to collect and analyze data, plot data
+              using MATLAB, and find values of physical components through calculations.
+            </p>
+
+            <h4>Independent model validation at the target currents</h4>
+            <p>
+              To check the fitted model against something other than the data it was fit to, I
+              compared its predicted LED voltage, V = N&middot;V<sub>T</sub>&middot;ln(I/I<sub>s</sub> + 1)
+              + I&middot;R<sub>s</sub> (using I<sub>s</sub> = 3.93e-17 A, N = 2.11, R<sub>s</sub> = 2 &Omega;,
+              and V<sub>T</sub> = kT/q, about 26&nbsp;mV at room temperature), with an independent
+              value at each target current. The independent values come from
+              <span class="todo">[a separate measurement not used in the fit, or the LED datasheet forward voltage]</span>.
+            </p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Target current</th>
+                    <th>Model-predicted voltage</th>
+                    <th>Independent voltage</th>
+                    <th>Source of independent value</th>
+                    <th>Difference</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="todo">[current 1, mA]</td>
+                    <td class="todo">[V]</td>
+                    <td class="todo">[V]</td>
+                    <td class="todo">[source]</td>
+                    <td class="todo">[mV or %]</td>
+                  </tr>
+                  <tr>
+                    <td class="todo">[current 2, mA]</td>
+                    <td class="todo">[V]</td>
+                    <td class="todo">[V]</td>
+                    <td class="todo">[source]</td>
+                    <td class="todo">[mV or %]</td>
+                  </tr>
+                  <tr>
+                    <td class="todo">[current 3, mA]</td>
+                    <td class="todo">[V]</td>
+                    <td class="todo">[V]</td>
+                    <td class="todo">[source]</td>
+                    <td class="todo">[mV or %]</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </article>
@@ -148,28 +199,70 @@
         <article class="project">
           <div class="project-photos">
             <div class="project-image">
-              <img src="project-4.jpg" alt="Describe project 4 photo here">
-              <div class="placeholder">Project 4 image</div>
+              <img src="project-4.jpg" alt="KiCad PCB schematic for the optical receiver and transmitter board">
             </div>
             <div class="project-image 2">
-              <img src="project-4b.jpg" alt="Describe project 4 photo 2 here">
+              <img src="project-4b.jpg" alt="Optical Receiver PCB: additional figure">
             </div>
             <div class="project-image 3">
-              <img src="project-4c.jpg" alt="Describe project 4 photo 3 here">
+              <img src="project-4c.jpg" alt="Optical Receiver PCB: additional figure">
             </div>
           </div>
-            <div class="project-body">
-              <h3>Optical Receiver PCB</h3>
-              <p>
-                This is the PCB schematic that I designed in Kicad for our optical
-                receiver and transmitter board. I created the schematic for our
-                breadboard first then assigned specific footprints for the 
-                physical components used. I then arranged the components in the 
-                PCB schematic to convenient positions for the tracks. Ideally,
-                the PCB should work the same way as the breadboard receiver, with a
-                signal strength of 0.33V. The three signal magnitudes are: 
-                0.6124425765258715, 0.6104775460736676, and 0.4154920315972459.
-              </p>
+          <div class="project-body">
+            <h3>Optical Receiver PCB</h3>
+            <p>
+              This is the PCB schematic that I designed in Kicad for our optical
+              receiver and transmitter board. I created the schematic for our
+              breadboard first then assigned specific footprints for the
+              physical components used. I then arranged the components in the
+              PCB schematic to convenient positions for the tracks. Ideally,
+              the PCB should work the same way as the breadboard receiver. The table
+              below keeps the two apart: values marked "Measured (breadboard)" are
+              results I measured, and values marked "Expected (PCB)" are the
+              performance I expect from the board, not measurements.
+            </p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Signal</th>
+                    <th>Magnitude</th>
+                    <th>Frequency</th>
+                    <th>Measurement conditions</th>
+                    <th>Result type</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Signal 1</td>
+                    <td>0.612 <span class="todo">[unit]</span></td>
+                    <td class="todo">[frequency, Hz/kHz]</td>
+                    <td class="todo">[input amplitude, supply, load, ...]</td>
+                    <td>Measured (breadboard)</td>
+                  </tr>
+                  <tr>
+                    <td>Signal 2</td>
+                    <td>0.610 <span class="todo">[unit]</span></td>
+                    <td class="todo">[frequency, Hz/kHz]</td>
+                    <td class="todo">[input amplitude, supply, load, ...]</td>
+                    <td>Measured (breadboard)</td>
+                  </tr>
+                  <tr>
+                    <td>Signal 3</td>
+                    <td>0.415 <span class="todo">[unit]</span></td>
+                    <td class="todo">[frequency, Hz/kHz]</td>
+                    <td class="todo">[input amplitude, supply, load, ...]</td>
+                    <td>Measured (breadboard)</td>
+                  </tr>
+                  <tr>
+                    <td>Signal strength</td>
+                    <td>0.33 V</td>
+                    <td class="todo">[frequency, Hz/kHz]</td>
+                    <td class="todo">[conditions the PCB is expected to meet]</td>
+                    <td>Expected (PCB)</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </article>
@@ -182,16 +275,26 @@
       <h2>Design Journey Note</h2>
       <p class="note">
         This semester in Electronic Circuit Design I have learned how to build and
-        simulate circuits using Ngspice and Qucs-s. I have gained a deeper understanding 
+        simulate circuits using Ngspice and Qucs-s. I have gained a deeper understanding
         of how to solve circuits with sinusoidal voltage and current sources.
-        Something I am able to do now that I was not able to do at the beginning of 
-        the semester is the ability to build circuits directly from the simulation to 
-        the physical board. I've done a lot of breadboard circuit practice and I learned 
-        how to build a circuit and PCB schematic in Kicad. 
-        One of the BYU Aims is "Intellectually Enlarging". Focusing on applying concepts 
-        we've learned in class helps me work on this BYU Aim as I am able to grow 
+        Something I am able to do now that I was not able to do at the beginning of
+        the semester is the ability to build circuits directly from the simulation to
+        the physical board. I've done a lot of breadboard circuit practice and I learned
+        how to build a circuit and PCB schematic in Kicad.
+        One of the BYU Aims is "Intellectually Enlarging". Focusing on applying concepts
+        we've learned in class helps me work on this BYU Aim as I am able to grow
         intellectually through practice. Building circuits and measuring signals
         have helped deepen my understanding of circuit design concepts.
+      </p>
+
+      <h3>Revision from Checkpoint 1 feedback</h3>
+      <p class="note">
+        <strong>Feedback I received:</strong>
+        <span class="todo">[what the Checkpoint 1 feedback said, in a sentence]</span><br>
+        <strong>What I changed:</strong>
+        <span class="todo">[the specific revision, and which project or section it is in]</span><br>
+        <strong>Result:</strong>
+        <span class="todo">[how the final version is better, and where to see the change]</span>
       </p>
     </section>
 
