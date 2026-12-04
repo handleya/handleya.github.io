@@ -70,6 +70,18 @@
               that I have learned how to solve this circuit by hand and create an accurate
               virtual simulation of the circuit. I am now able to do the same with other
               types of circuits, not just bandpass filters.
+              Revision: In the second image, I made a slight revision to the original op amp 
+              simulation. According to its datasheet, the MCP6001 op amp is capable of handling 
+              a supply voltage of 1.8V to 6.0V. The original design used two 15V power supplies, 
+              which far exceeds the op amp's supply limit. I changed the two power supplies to
+              be 2.5V each (which is within 1.8V to 6.0V). After modifying the power supplies
+              and running the circuit simulation, I discovered that the gain and the bandpass
+              filter measurements are the exact same as when the power supplies were 15V.
+              Through this design revision, it confirmed that gain is set by the resistors 
+              and capacitors of a circuit and that the supply voltage only matters when it
+              limits what an op amp can do, such as clipping the output of the circuit.
+              This revision also demonstrates my ability to read datasheets and gather crucial
+              information about electrical components through them. 
             </p>
           </div>
         </article>
@@ -151,6 +163,15 @@
           <div class="project-body">
             <h3>Optical Receiver PCB</h3>
             <p>
+              This is the PCB schematic that I designed in Kicad for our optical
+              receiver and transmitter board. I created the schematic for our
+              breadboard first then assigned specific footprints for the 
+              physical components used. I then arranged the components in the 
+              PCB schematic to convenient positions for the tracks. Ideally,
+              the PCB should work the same way as the breadboard receiver, with a
+              signal strength of 0.33V. The three signal magnitudes are: 
+              0.6124425765258715, 0.6104775460736676, and 0.4154920315972459.
+              
               This is the PCB schematic that I designed in Kicad for our optical
               receiver and transmitter board. I created the schematic for our
               breadboard first then assigned specific footprints for the
