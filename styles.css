@@ -8,9 +8,6 @@
   --rule: #000000;          /* lines and image borders */
   --placeholder: #cccccc;   /* empty image box */
   --font: "EB Garamond", Garamond, "Times New Roman", Georgia, serif;
-  /* Page column width. Side margins are whatever is left over, so a bigger
-     number = smaller margins. 872px is 192px (2 in) wider than before, which
-     takes about 1 inch off each side on a wide screen. */
   --max-width: 872px;
 }
 
@@ -73,8 +70,6 @@ h3 { font-size: 1.1rem; }
 .links a { margin-right: 1.25rem; font-weight: 600; }
 
 /* ---------- Section 2: Projects ---------- */
-/* One project per row: a row of up to three photos, then the title, then the
-   description. Add more <article class="project"> blocks to add more projects. */
 .project-grid {
   display: flex;
   flex-direction: column;
@@ -96,9 +91,7 @@ h3 { font-size: 1.1rem; }
   background: var(--placeholder);
   border: 1px solid var(--rule);
 }
-/* A photo with no image file disappears completely (no gray box) */
 .project-image.empty { display: none; }
-/* If a project has no photos at all, drop the whole photo row */
 .project-photos:not(:has(.project-image:not(.empty))) { display: none; }
 .project-image img {
   width: 100%;
