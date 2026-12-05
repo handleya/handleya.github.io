@@ -143,6 +143,8 @@
               using an oscilloscope to collect data and plot current vs. voltage of the
               LED. This demonstrates my ability to collect and analyze data, plot data
               using MATLAB, and find values of physical components through calculations.
+
+              Add independent LED-model validation at the target currents
             </p>
           </div>
         </article>
@@ -168,19 +170,21 @@
               breadboard first then assigned specific footprints for the 
               physical components used. I then arranged the components in the 
               PCB schematic to convenient positions for the tracks. Ideally,
-              the PCB should work the same way as the breadboard receiver, with a
-              signal strength of 0.33V. The three signal magnitudes are: 
-              0.6124425765258715, 0.6104775460736676, and 0.4154920315972459.
-              
-              This is the PCB schematic that I designed in Kicad for our optical
-              receiver and transmitter board. I created the schematic for our
-              breadboard first then assigned specific footprints for the
-              physical components used. I then arranged the components in the
-              PCB schematic to convenient positions for the tracks. Ideally,
-              the PCB should work the same way as the breadboard receiver. The table
-              below keeps the two apart: values marked "Measured (breadboard)" are
-              results I measured, and values marked "Expected (PCB)" are the
-              performance I expect from the board, not measurements.
+              the PCB should work the same way as the breadboard receiver. The
+              table below summarizes the results we obtained from measuring
+              the breadboard portion of the receiver. The maximum receiver
+              signal strength is 0.33V. All of the signals were received
+              from a laser tag gun transmitting a square wave. The PCB has to
+              be able to receive and process the laser tag gun square wave as
+              similarly to the breadboard as possible, so the final magnitudes
+              from the PCB should be almost the exact same as the breadboard.
+              Revision: While soldering and testing the actual PCB, we realized
+              that there was a slight issue with the design. The second image
+              is the original PCB schematic, and the third image is the revised
+              PCB schematic. There was one main issue with the original: the 
+              connection from the diode to Vp was incorrect. The diode connection
+              needed to be closer to the 3.3V power supply. Since that has been
+              revised, hypothetically, the revised PCB should work as expected.
             </p>
             <div class="table-wrap">
               <table class="data-table">
@@ -189,38 +193,23 @@
                     <th>Signal</th>
                     <th>Magnitude</th>
                     <th>Frequency</th>
-                    <th>Measurement conditions</th>
-                    <th>Result type</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td>Signal 1</td>
-                    <td>0.612 <span class="todo">[unit]</span></td>
-                    <td class="todo">[frequency, Hz/kHz]</td>
-                    <td class="todo">[input amplitude, supply, load, ...]</td>
-                    <td>Measured (breadboard)</td>
+                    <td>0.6124</td>
+                    <td>1250Hz for 56ms</td>
                   </tr>
                   <tr>
                     <td>Signal 2</td>
-                    <td>0.610 <span class="todo">[unit]</span></td>
-                    <td class="todo">[frequency, Hz/kHz]</td>
-                    <td class="todo">[input amplitude, supply, load, ...]</td>
-                    <td>Measured (breadboard)</td>
+                    <td>0.6105</td>
+                    <td>2000Hz for 56ms</td>
                   </tr>
                   <tr>
                     <td>Signal 3</td>
-                    <td>0.415 <span class="todo">[unit]</span></td>
-                    <td class="todo">[frequency, Hz/kHz]</td>
-                    <td class="todo">[input amplitude, supply, load, ...]</td>
-                    <td>Measured (breadboard)</td>
-                  </tr>
-                  <tr>
-                    <td>Signal strength</td>
-                    <td>0.33 V</td>
-                    <td class="todo">[frequency, Hz/kHz]</td>
-                    <td class="todo">[conditions the PCB is expected to meet]</td>
-                    <td>Expected (PCB)</td>
+                    <td>0.4155</td>
+                    <td>3636Hz for 56ms</td>
                   </tr>
                 </tbody>
               </table>
@@ -241,11 +230,23 @@
         Something I am able to do now that I was not able to do at the beginning of
         the semester is the ability to build circuits directly from the simulation to
         the physical board. I've done a lot of breadboard circuit practice and I learned
-        how to build a circuit and PCB schematic in Kicad.
+        how to build a circuit and PCB schematic in Kicad. Throughout the semester, I
+        have definitely seen how concepts build up on each other. I am now able to look
+        back on homework problems that seemed incredibly difficult in the moment and
+        know exactly what steps I need to take to start solving them. It's been really
+        cool to see how the concepts I've learned in this class have better taught me 
+        how to problem solve and become a better engineer.
         One of the BYU Aims is "Intellectually Enlarging". Focusing on applying concepts
         we've learned in class helps me work on this BYU Aim as I am able to grow
         intellectually through practice. Building circuits and measuring signals
-        have helped deepen my understanding of circuit design concepts.
+        have helped deepen my understanding of circuit design concepts. Another 
+        BYU Aim is "Character Building". This class has been difficult, and it has
+        challenged me in ways I could have never imagined. The projects included in 
+        this portfolio showcase the results of the many hours I've spent in lab and 
+        working on homework. Every difficulty I have experienced in this class has 
+        built my character by strengthening me and teaching me resilience. 
+        To help me create this portfolio, I used Claude to help me code the css and 
+        javascript portions since I am not familiar with those two coding languages.
       </p>
     </section>
 
@@ -255,7 +256,6 @@
     <p>&copy; <span id="year">2026</span></p>
   </footer>
 
-  <!-- Popup that shows a project image at full size -->
   <dialog id="lightbox" class="lightbox" aria-label="Enlarged image">
     <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
     <img src="" alt="">
