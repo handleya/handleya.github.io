@@ -138,14 +138,49 @@
               the LED and resistor. Using an oscilloscope, the voltage across both
               components was converted into a .csv so that the data for the LED could
               be plotted for its current vs. voltage. The line of best fit returned the
-              values of 3.93e-17 A for Is, 2.11 for N, and 2 ohms for Rs. This circuit
+              values of 3.93e-17 A for Is, 2.11 for N, and 2 ohms for Rs. Included above
+              is an image of the simulated circuit using the calculated diode values.
+              Below is a table with the simulated vs. measured values. It is important to 
+              note that for the target current of 100mA, different resistor values caused 
+              vastly different results. A simulated value of 30 ohms returned 95.8mA which 
+              returns a measurement error of 0.84% with our measured resistor value. This circuit
               analysis lab taught me how to find the Is, N, and Rs values for a diode by
               using an oscilloscope to collect data and plot current vs. voltage of the
               LED. This demonstrates my ability to collect and analyze data, plot data
               using MATLAB, and find values of physical components through calculations.
-
-              Add independent LED-model validation at the target currents
             </p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Target Current</th>
+                    <th>Resistor (simulated)</th>
+                    <th>Simulated Current</th>
+                    <th>Resistor (measured)</th>
+                    <th>Measured Current</th>
+                    <th>Measurement Error</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>10mA</td>
+                    <td>315 ohms</td>
+                    <td>10.1mA</td>
+                    <td>320 ohms</td>
+                    <td>9.76mA</td>
+                    <td>3.37%</td>
+                  </tr>
+                  <tr>
+                    <td>100mA</td>
+                    <td>28 ohms</td>
+                    <td>102mA</td>
+                    <td>30 ohms</td>
+                    <td>95mA</td>
+                    <td>6.87%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </article>
         <br>
